@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors - warm, playful, Indian heritage palette -->
+    <color name="colorPrimary">#E65100</color>
+    <color name="colorPrimaryDark">#BF360C</color>
+    <color name="colorPrimaryLight">#FF8A65</color>
+    <color name="colorAccent">#FFB300</color>
+    <color name="colorAccentLight">#FFE082</color>
+
+    <!-- Background Colors -->
+    <color name="colorBackground">#FFF8F0</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorCard">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="colorTextPrimary">#212121</color>
+    <color name="colorTextSecondary">#757575</color>
+    <color name="colorTextHint">#BDBDBD</color>
+    <color name="colorTextOnPrimary">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="colorAuthentic">#2E7D32</color>
+    <color name="colorAuthenticLight">#E8F5E9</color>
+    <color name="colorFake">#C62828</color>
+    <color name="colorFakeLight">#FFEBEE</color>
+
+    <!-- Feature Card Colors -->
+    <color name="colorVerify">#1565C0</color>
+    <color name="colorVerifyLight">#E3F2FD</color>
+    <color name="colorHowMade">#6A1B9A</color>
+    <color name="colorHowMadeLight">#F3E5F5</color>
+    <color name="colorMeetMaker">#00838F</color>
+    <color name="colorMeetMakerLight">#E0F7FA</color>
+    <color name="colorCatalog">#E65100</color>
+    <color name="colorCatalogLight">#FBE9E7</color>
+
+    <!-- Misc -->
+    <color name="colorDivider">#E0E0E0</color>
+    <color name="colorShadow">#1A000000</color>
+    <color name="colorGold">#F9A825</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

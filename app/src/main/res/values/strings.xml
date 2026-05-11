@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Channapatna Namma Pride</string>
+
+    <string name="app_tagline">Preserving Indian Heritage</string>
+
+    <string name="national_pride">India National Pride</string>
+
+    <string name="gi_desc">Authentic GI Tagged Wooden Toys</string>
+
+    <string name="home_title">Explore Channapatna Toys</string>
+
+    <string name="verify_toy">Verify My Toy</string>
+
+    <string name="verify_card_title">Verify Authenticity</string>
+
+    <string name="verify_card_desc">
+        Check whether your toy is GI certified
+    </string>
+
+    <string name="how_its_made">How Its Made</string>
+
+    <string name="how_made_desc">
+        Learn the traditional toy making process
+    </string>
+
+    <string name="meet_maker">Meet The Maker</string>
+
+    <string name="meet_maker_desc">
+        Discover skilled artisans
+    </string>
+
+    <string name="toy_catalog">Toy Catalog</string>
+
+    <string name="catalog_desc">
+        Browse handcrafted toys
+    </string>
+
+    <string name="language_switch">
+        Switch Language
+    </string>
+
+    <string name="verify_your_toy">
+        Verify Your Toy
+    </string>
+
+    <string name="enter_toy_id">
+        Enter Toy ID
+    </string>
+
+    <string name="verify_button">
+        VERIFY
+    </string>
+
+    <string name="view_artisan_profile">
+        View Artisan Profile
+    </string>
+
+    <string name="admin_panel">
+        Admin Panel
+    </string>
+
+    <string name="back_button">
+        Back
+    </string>
+
+    <string name="meet_the_maker">
+        Meet The Maker
+    </string>
+
+    <string name="artisan_workshops">
+        Artisan Workshops
+    </string>
+
+    <string name="artisan_count">
+        5 Artisans Found
+    </string>
+
+    <string name="all_products_gi">
+        All products are GI Tagged
+    </string>
+
+    <string name="step1_desc">
+        Hale wood is selected carefully.
+    </string>
+
+    <string name="step2_desc">
+        Wood is shaped on a lathe machine.
+    </string>
+
+    <string name="step3_desc">
+        Natural colors are applied.
+    </string>
+
+    <string name="step4_desc">
+        Toys are polished carefully.
+    </string>
+
+    <string name="step5_desc">
+        Final quality check is done.
+    </string>
+    <string name="authentic">
+    Authentic GI Product
+</string>
+
+    <string name="fake_toy_message">
+    This toy is not found in the GI database.
+</string>
+    <string name="artisan_profile">Artisan Profile</string>
+
+    <string name="sample_name">Raju Gowda</string>
+
+    <string name="sample_workshop">Gowda Crafts</string>
+
+    <string name="sample_location">Channapatna</string>
+
+    <string name="sample_experience">25 Years</string>
+
+    <string name="sample_speciality">Wooden Toys</string>
+
+    <string name="sample_rating">4.8</string>
+
+</resources>

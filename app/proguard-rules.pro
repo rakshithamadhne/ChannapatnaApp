@@ -1,0 +1,3 @@
+-keep class com.channapatna.nammapride.models.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*

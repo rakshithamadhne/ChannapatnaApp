@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="180dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="12dp"
+    android:layout_margin="8dp"
+    android:elevation="3dp">
+
+    <!-- TOY EMOJI -->
+
+    <TextView
+        android:id="@+id/tvEmoji"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:gravity="center"
+        android:text="🪆"
+        android:textSize="48sp"
+        android:background="#FFF3E0" />
+
+    <!-- TOY NAME -->
+
+    <TextView
+        android:id="@+id/tvToyName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Classic Rocking Horse"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#212121"
+        android:layout_marginTop="12dp" />
+
+    <!-- CATEGORY -->
+
+    <TextView
+        android:id="@+id/tvCategory"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Rocking Toys"
+        android:textColor="#E65100"
+        android:textSize="13sp"
+        android:layout_marginTop="4dp" />
+
+    <!-- ARTISAN -->
+
+    <TextView
+        android:id="@+id/tvArtisan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="By Raju Gowda"
+        android:textColor="#757575"
+        android:textSize="12sp"
+        android:layout_marginTop="4dp" />
+
+    <!-- PRICE -->
+
+    <TextView
+        android:id="@+id/tvPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="₹850"
+        android:textStyle="bold"
+        android:textSize="22sp"
+        android:textColor="#2E7D32"
+        android:layout_marginTop="8dp" />
+
+    <!-- AUTHENTIC -->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="✓ Authentic GI"
+        android:textColor="#2E7D32"
+        android:textSize="12sp"
+        android:layout_marginTop="4dp" />
+
+</LinearLayout>

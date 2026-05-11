@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "610889303344",
+    "firebase_url": "https://channapatnapride-default-rtdb.firebaseio.com",
+    "project_id": "channapatnapride",
+    "storage_bucket": "channapatnapride.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:610889303344:android:b4274b75207e429b7334f5",
+        "android_client_info": {
+          "package_name": "com.channapatna.nammapride"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBtUy2_jgXXCuTBqqcvlyDn47UHMftcjk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:610889303344:android:d3f172236c341ebf7334f5",
+        "android_client_info": {
+          "package_name": "com.example.channapatnapride"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBtUy2_jgXXCuTBqqcvlyDn47UHMftcjk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

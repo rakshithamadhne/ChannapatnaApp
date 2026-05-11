@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">ಚನ್ನಪಟ್ಟಣ - ನಮ್ಮ ಹೆಮ್ಮೆ</string>
+
+    <string name="app_tagline">
+        ಭಾರತದ ರಾಷ್ಟ್ರೀಯ ಪರಂಪರೆಯನ್ನು ಉಳಿಸುತ್ತಿದೆ
+    </string>
+
+    <string name="national_pride">
+        ಭಾರತದ ರಾಷ್ಟ್ರೀಯ ಹೆಮ್ಮೆ
+    </string>
+
+    <string name="gi_desc">
+        ನೈಜ GI ಟ್ಯಾಗ್ ಹೊಂದಿದ ಮರದ ಆಟಿಕೆಗಳು
+    </string>
+
+    <string name="home_title">
+        ಚನ್ನಪಟ್ಟಣ ಆಟಿಕೆಗಳನ್ನು ಅನ್ವೇಷಿಸಿ
+    </string>
+
+    <string name="verify_toy">
+        ನನ್ನ ಆಟಿಕೆಯನ್ನು ಪರಿಶೀಲಿಸಿ
+    </string>
+
+    <string name="verify_card_title">
+        ನೈಜತೆ ಪರಿಶೀಲನೆ
+    </string>
+
+    <string name="verify_card_desc">
+        ನಿಮ್ಮ ಆಟಿಕೆ GI ಪ್ರಮಾಣೀಕೃತವೋ ಪರಿಶೀಲಿಸಿ
+    </string>
+
+    <string name="how_its_made">
+        ಹೇಗೆ ತಯಾರಿಸಲಾಗುತ್ತದೆ
+    </string>
+
+    <string name="how_made_desc">
+        ಸಾಂಪ್ರದಾಯಿಕ ಆಟಿಕೆ ತಯಾರಿಕಾ ವಿಧಾನವನ್ನು ತಿಳಿಯಿರಿ
+    </string>
+
+    <string name="meet_maker">
+        ಕಲಾವಿದರನ್ನು ಭೇಟಿ ಮಾಡಿ
+    </string>
+
+    <string name="meet_maker_desc">
+        ನಿಪುಣ ಚನ್ನಪಟ್ಟಣ ಕಲಾವಿದರನ್ನು ತಿಳಿಯಿರಿ
+    </string>
+
+    <string name="toy_catalog">
+        ಆಟಿಕೆಗಳ ಪಟ್ಟಿ
+    </string>
+
+    <string name="catalog_desc">
+        ಕೈತಯಾರಿಸಿದ ಮರದ ಆಟಿಕೆಗಳನ್ನು ವೀಕ್ಷಿಸಿ
+    </string>
+
+    <string name="language_switch">
+        ಭಾಷೆ ಬದಲಾಯಿಸಿ
+    </string>
+
+    <string name="verify_your_toy">
+        ನಿಮ್ಮ ಆಟಿಕೆಯನ್ನು ಪರಿಶೀಲಿಸಿ
+    </string>
+
+    <string name="enter_toy_id">
+        ಆಟಿಕೆಯ ಐಡಿ ನಮೂದಿಸಿ
+    </string>
+
+    <string name="verify_button">
+        ಪರಿಶೀಲಿಸಿ
+    </string>
+
+    <string name="view_artisan_profile">
+        ಕಲಾವಿದರ ಪ್ರೊಫೈಲ್ ನೋಡಿ
+    </string>
+
+    <string name="admin_panel">
+        ಆಡ್ಮಿನ್ ಪ್ಯಾನೆಲ್
+    </string>
+
+    <string name="back_button">
+        ಹಿಂದೆ
+    </string>
+
+    <string name="meet_the_maker">
+        ಕಲಾವಿದರನ್ನು ಭೇಟಿ ಮಾಡಿ
+    </string>
+
+    <string name="artisan_workshops">
+        ಚನ್ನಪಟ್ಟಣ ಕಲಾವಿದರ ಕಾರ್ಯಾಗಾರಗಳು
+    </string>
+
+    <string name="artisan_count">
+        5 ಕಲಾವಿದರು
+    </string>
+
+    <string name="all_products_gi">
+        ಎಲ್ಲಾ ಉತ್ಪನ್ನಗಳು GI ಟ್ಯಾಗ್ ಹೊಂದಿವೆ
+    </string>
+
+    <string name="step1_desc">
+        ಹಳೆ ಮರವನ್ನು ಜಾಗ್ರತೆಯಿಂದ ಆಯ್ಕೆ ಮಾಡಲಾಗುತ್ತದೆ.
+    </string>
+
+    <string name="step2_desc">
+        ಮರವನ್ನು ಸಾಂಪ್ರದಾಯಿಕ ಯಂತ್ರದಲ್ಲಿ ಆಕಾರಗೊಳಿಸಲಾಗುತ್ತದೆ.
+    </string>
+
+    <string name="step3_desc">
+        ನೈಸರ್ಗಿಕ ಬಣ್ಣಗಳು ಮತ್ತು ಲ್ಯಾಕ್ ಬಳಸಿ ಬಣ್ಣಿಸಲಾಗುತ್ತದೆ.
+    </string>
+
+    <string name="step4_desc">
+        ಕಲಾವಿದರು ಆಟಿಕೆಗಳನ್ನು ಹೊಳೆಯುವಂತೆ ಮೆರುಗು ಕೊಡುತ್ತಾರೆ.
+    </string>
+
+    <string name="step5_desc">
+        GI ನೈಜತೆ ಮತ್ತು ಗುಣಮಟ್ಟ ಪರಿಶೀಲಿಸಲಾಗುತ್ತದೆ.
+    </string>
+    <string name="authentic">
+    ನೈಜ GI ಉತ್ಪನ್ನ
+</string>
+
+    <string name="fake_toy_message">
+    ಈ ಆಟಿಕೆ GI ಡೇಟಾಬೇಸ್‌ನಲ್ಲಿ ಕಂಡುಬಂದಿಲ್ಲ.
+</string>
+    <string name="artisan_profile">ಕಲಾವಿದರ ಪ್ರೊಫೈಲ್</string>
+
+    <string name="sample_name">ರಾಜು ಗೌಡ</string>
+
+    <string name="sample_workshop">ಗೌಡ ಕ್ರಾಫ್ಟ್ಸ್</string>
+
+    <string name="sample_location">ಚನ್ನಪಟ್ಟಣ</string>
+
+    <string name="sample_experience">25 ವರ್ಷಗಳು</string>
+
+    <string name="sample_speciality">ಮರದ ಆಟಿಕೆಗಳು</string>
+
+    <string name="sample_rating">4.8</string>
+</resources>
