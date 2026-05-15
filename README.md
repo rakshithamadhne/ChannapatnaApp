@@ -129,6 +129,53 @@ app/src/main/
 - Add new toy IDs, artisan profiles, update catalog
 
 ---
+---
 
+# App Screenshots
+
+## Splash Screen
+![Splash](screenshots/splash_screen.jpeg)
+
+## Home Screen English
+![Home English](screenshots/home_english.jpeg)
+
+## Home Screen Kannada
+![Home Kannada](screenshots/home_kannada.jpeg)
+
+## Verify Authentic Toy
+![Verify Authentic](screenshots/verify_authentic.jpeg)
+
+## Artisan Profile English
+![Artisan English](screenshots/artisan_profile_english.jpeg)
+
+## Artisan Profile Kannada
+![Artisan Kannada](screenshots/artisan_profile_kannada.jpeg)
+
+## Verify Fake Toy
+![Verify Fake](screenshots/verify_fake.jpeg)
+
+## How It's Made English
+![How English](screenshots/how_its_made_english.jpeg)
+
+## How It's Made Kannada
+![How Kannada](screenshots/how_its_made_kannada.jpeg)
+
+## Meet The Maker English
+![Meet English](screenshots/meet_maker_english.jpeg)
+
+## Meet The Maker Kannada
+![Meet Kannada](screenshots/meet_maker_kannada.jpeg)
+
+## Toy Catalog English
+![Catalog English](screenshots/toy_catalog_english.jpeg)
+
+## Toy Catalog Kannada
+![Catalog Kannada](screenshots/toy_catalog_kannada.jpeg)
+
+## Toy Details
+![Toy Details](screenshots/toy_details.jpeg)
+
+## Admin Login
+![Admin Login](screenshots/admin_login.jpeg)
 *Made for VTU MindMatrix Internship – Domain: Android App Development using GenAI*
 *Student: Rakshitha R | Batch: vtu-go-getters-g1*
